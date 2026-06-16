@@ -1,0 +1,25 @@
+{
+  "package": "hgnn_irl_final_experiment_20260611",
+  "created_at": "2026-06-11",
+  "purpose": "Clean final HGNN-IRL multiregion full-evidence experiment package",
+  "main_method": "progress_hgnn_irl",
+  "choice_ranking_weight": 0.35,
+  "mobility_window": "4-6",
+  "mobility_dropout_rate": 0.20,
+  "required_files": [
+    "data/hgnn_irl_functional_dataset_multiregion_clean_noloop_20260607.zip",
+    "data/hgnn_irl_multiregion_fixed_od_datasets_20260609.zip",
+    "dependencies/functional_hgnn_irl_hygmap_inspired_scripts_202606071035.zip",
+    "scripts/run_multiregion_sota_experiment_20260608.py",
+    "scripts/run_fixed_od_rerank_experiment_20260609.py",
+    "scripts/run_full_evidence_experiment_20260610.sh",
+    "scripts/run_choice_weight_sensitivity_20260610.sh",
+    "scripts/analyze_significance_and_stability_20260610.py",
+    "scripts/aggregate_choice_weight_sensitivity_20260610.py",
+    "scripts/render_multiregion_reward_visualizations_20260610.py",
+    "run_final_full_evidence_20260611.sh",
+    "run_final_choice_weight_sensitivity_20260611.sh",
+    "run_final_reward_visualizations_20260611.sh",
+    "README_FINAL_EXPERIMENT_20260611.md"
+  ]
+}

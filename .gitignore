@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+conda-env/
+
+# Logs
+*.log
+logs/
+wandb/
+runs/
+
+# Experiment outputs
+outputs/
+outputs_*/
+checkpoints/
+results/raw/
+
+# Model / binary files
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.npy
+*.npz
+*.pkl
+*.pickle
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Data
+data/
+datasets/
+
+# OS / editor
+.DS_Store
+.vscode/
